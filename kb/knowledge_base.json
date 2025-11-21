@@ -1,0 +1,86 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Checkout error 500 on mobile",
+    "category": "Bug",
+    "symptoms": ["500", "checkout", "mobile", "payment", "crash"],
+    "recommended_action": "Escalate to payments/backend team and link to incident INC-2023-09-10."
+  },
+  {
+    "id": "KB-002",
+    "title": "Users cannot log in due to invalid token",
+    "category": "Login",
+    "symptoms": ["cannot log in", "login failed", "invalid token", "session expired"],
+    "recommended_action": "Ask user to log out from all devices and clear browser cache; if issue persists, escalate to auth team."
+  },
+  {
+    "id": "KB-003",
+    "title": "Slow dashboard load times during peak hours",
+    "category": "Performance",
+    "symptoms": ["slow", "timeout", "dashboard", "takes long", "loading spinner"],
+    "recommended_action": "Check current status page for known degradation; if active, attach status link and reassure user."
+  },
+  {
+    "id": "KB-004",
+    "title": "Billing card declined by payment processor",
+    "category": "Billing",
+    "symptoms": ["card declined", "payment failed", "billing", "credit card"],
+    "recommended_action": "Ask customer to verify card details or try another card; if still failing, escalate to billing team with timestamp."
+  },
+  {
+    "id": "KB-005",
+    "title": "Invoice not received via email",
+    "category": "Billing",
+    "symptoms": ["no invoice", "missing invoice", "receipt not received", "email invoice"],
+    "recommended_action": "Verify billing email address, check spam folder, and resend invoice from admin panel."
+  },
+  {
+    "id": "KB-006",
+    "title": "Two-factor authentication code not arriving",
+    "category": "Login",
+    "symptoms": ["no 2fa code", "otp not received", "verification code not arriving", "two factor"],
+    "recommended_action": "Ask user to check spam/sms filters; if multiple attempts fail, temporarily disable 2FA after verifying identity."
+  },
+  {
+    "id": "KB-007",
+    "title": "Reports export stuck in processing",
+    "category": "Bug",
+    "symptoms": ["export stuck", "report never finishes", "processing forever", "download not available"],
+    "recommended_action": "Check background jobs queue; if job is delayed, inform user and attach status page; otherwise escalate to data team."
+  },
+  {
+    "id": "KB-008",
+    "title": "Notification emails being sent to wrong address",
+    "category": "Account",
+    "symptoms": ["wrong email", "notifications to old address", "email change not applied"],
+    "recommended_action": "Verify primary email in profile and organization settings; correct the email and trigger a test notification."
+  },
+  {
+    "id": "KB-009",
+    "title": "How to reset user password",
+    "category": "Question/How-To",
+    "symptoms": ["how to reset password", "forgot password", "change password", "reset link"],
+    "recommended_action": "Send link to password reset documentation and outline the steps briefly in the reply."
+  },
+  {
+    "id": "KB-010",
+    "title": "API requests returning 429 rate limit exceeded",
+    "category": "Performance",
+    "symptoms": ["429", "rate limit", "too many requests", "api throttling"],
+    "recommended_action": "Explain current rate limits, suggest backoff/retry strategy, and attach API rate limit documentation."
+  },
+  {
+    "id": "KB-011",
+    "title": "Team member cannot see shared project",
+    "category": "Account",
+    "symptoms": ["cannot see project", "missing project", "no access", "permissions", "sharing"],
+    "recommended_action": "Verify project sharing settings and user role; ask user to re-invite if necessary and confirm correct workspace."
+  },
+  {
+    "id": "KB-012",
+    "title": "Mobile app keeps signing user out",
+    "category": "Bug",
+    "symptoms": ["mobile app logout", "keeps signing out", "session not persisted", "logged out frequently"],
+    "recommended_action": "Ask user to update to latest app version and re-login; if still happening, collect device + OS details and escalate to mobile team."
+  }
+]
